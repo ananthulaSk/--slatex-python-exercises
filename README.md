@@ -28,9 +28,9 @@ Don't just watch tutorials — **write the code yourself, run it on your laptop,
 |---|---|---|---|---|
 | **Day 1** | Variables & Data Types | Banking balance & deposit (`₹10,000 + ₹2,000`) | [`day_01_variables_and_data_types/`](./day_01_variables_and_data_types/) | `51:45` |
 | **Day 2** | Operators & Expressions | Shopping bill & discount calculator (`Decimal`) | [`day_02_operators_and_expressions/`](./day_02_operators_and_expressions/) | `51:45` |
-| **Day 3** | Strings & Input/Output | Customer registration profile | *Coming next* | `58:17` |
-| **Day 4** | Conditional Statements (`if/elif/else`) | ATM withdrawal simulator | *Coming next* | `01:21:40` |
-| **Day 5** | Loops (`for` / `while`) | Bank transaction history processor | *Coming next* | `01:44:09` |
+| **Day 3** | Strings & Input/Output | Customer registration profile | [`day_03_strings_and_io/`](./day_03_strings_and_io/) | `58:17` |
+| **Day 4** | Conditional Statements (`if/elif/else`) | ATM withdrawal simulator (`Decimal`) | [`day_04_conditional_statements/`](./day_04_conditional_statements/) | `01:21:40` |
+| **Day 5** | Loops (`for` / `while`) | Bank transaction history processor (`Decimal`) | [`day_05_loops/`](./day_05_loops/) | `01:44:09` |
 
 ---
 

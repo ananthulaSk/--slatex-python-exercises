@@ -1,0 +1,43 @@
+{
+  "day": 4,
+  "topic": "Conditional Statements (if/elif/else)",
+  "brand": "SlateX (@slatex_2026)",
+  "questions": [
+    {
+      "id": "d4_q1",
+      "level": 1,
+      "type": "MCQ",
+      "question": "In an if-elif-else chain, how many branches can execute for a single evaluation?",
+      "options": ["At most one", "All matching branches", "Always two", "Zero only"],
+      "answer": "At most one",
+      "explanation": "Once a condition evaluates to True, Python runs that branch and skips the rest of the chain."
+    },
+    {
+      "id": "d4_q2",
+      "level": 2,
+      "type": "OUTPUT_PREDICTION",
+      "question": "What prints for: x = 15; if x > 10: print('A'); elif x > 5: print('B')?",
+      "options": ["A", "B", "A and B", "Nothing"],
+      "answer": "A",
+      "explanation": "Because `x > 10` is True, the `elif x > 5` branch is skipped."
+    },
+    {
+      "id": "d4_q3",
+      "level": 2,
+      "type": "CODING",
+      "question": "Check if withdraw = 7000 exceeds balance = 5000 and print 'Insufficient balance' or 'Approved'.",
+      "solution": "balance = 5000\nwithdraw = 7000\nprint('Insufficient balance' if withdraw > balance else 'Approved')",
+      "expected_output": "Insufficient balance"
+    },
+    {
+      "id": "d4_q4",
+      "level": 3,
+      "type": "ENGINEERING_SCENARIO",
+      "question": "Two ATMs try to withdraw ₹4,000 from a ₹5,000 account simultaneously. How do banks prevent double-spending?",
+      "key_points": [
+        "Without locking, both requests read ₹5,000 and approve — resulting in ₹8,000 withdrawn (race condition).",
+        "Real banks use database ACID transactions with row-level locking (`SELECT ... FOR UPDATE`) or atomic conditional updates (`WHERE balance >= amount`)."
+      ]
+    }
+  ]
+}

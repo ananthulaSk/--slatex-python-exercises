@@ -1,0 +1,44 @@
+{
+  "day": 5,
+  "topic": "Loops (for & while)",
+  "brand": "SlateX (@slatex_2026)",
+  "questions": [
+    {
+      "id": "d5_q1",
+      "level": 1,
+      "type": "MCQ",
+      "question": "Which keyword immediately exits a loop?",
+      "options": ["continue", "pass", "break", "skip"],
+      "answer": "break",
+      "explanation": "`break` terminates the loop immediately; `continue` skips only the current iteration."
+    },
+    {
+      "id": "d5_q2",
+      "level": 2,
+      "type": "OUTPUT_PREDICTION",
+      "question": "What prints for: for n in [1,2,3,4]: if n == 3: continue; print(n, end=' ')?",
+      "options": ["1 2", "1 2 4", "1 2 3 4", "3"],
+      "answer": "1 2 4",
+      "explanation": "`continue` skips printing 3 and moves on to 4."
+    },
+    {
+      "id": "d5_q3",
+      "level": 2,
+      "type": "CODING",
+      "question": "Sum only positive deposits from [5000, -1200, 3000, -800] and print the total.",
+      "solution": "total = 0\nfor t in [5000, -1200, 3000, -800]:\n    if t <= 0:\n        continue\n    total += t\nprint(total)",
+      "expected_output": "8000"
+    },
+    {
+      "id": "d5_q4",
+      "level": 3,
+      "type": "ENGINEERING_SCENARIO",
+      "question": "Why shouldn't you sum 10 million bank transactions in a plain Python for-loop?",
+      "key_points": [
+        "Loading 10M rows into Python RAM is slow and memory-heavy.",
+        "Push aggregation down to the database (`SELECT SUM(amount)`) or use streaming/batch processing frameworks.",
+        "For `while` loops in production (e.g., API retries), always set `max_retries` and timeouts to prevent infinite hangs."
+      ]
+    }
+  ]
+}

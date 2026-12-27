@@ -1,0 +1,49 @@
+{
+  "day": 3,
+  "topic": "Strings & Input/Output",
+  "brand": "SlateX (@slatex_2026)",
+  "questions": [
+    {
+      "id": "d3_q1",
+      "level": 1,
+      "type": "MCQ",
+      "question": "Which statement about Python strings is TRUE?",
+      "options": [
+        "Strings can be modified in-place with s[0] = 'X'",
+        "Strings are immutable — methods return a new string",
+        "input() returns int when the user types digits",
+        "strip() converts text to uppercase"
+      ],
+      "answer": "Strings are immutable — methods return a new string",
+      "explanation": "Immutability enables safe sharing, hashing (dict keys), and predictable behavior across functions."
+    },
+    {
+      "id": "d3_q2",
+      "level": 2,
+      "type": "OUTPUT_PREDICTION",
+      "question": "What does print('SlateX'[::-1]) output?",
+      "options": ["SlateX", "XetalS", "xetals", "Error"],
+      "answer": "XetalS",
+      "explanation": "A slice step of -1 reverses the string character by character."
+    },
+    {
+      "id": "d3_q3",
+      "level": 2,
+      "type": "CODING",
+      "question": "Clean raw_email = '  User@Gmail.COM ' and print the normalized email.",
+      "solution": "raw_email = '  User@Gmail.COM '\nprint(raw_email.strip().lower())",
+      "expected_output": "user@gmail.com"
+    },
+    {
+      "id": "d3_q4",
+      "level": 3,
+      "type": "ENGINEERING_SCENARIO",
+      "question": "Why should production apps strip & lowercase emails before saving to PostgreSQL?",
+      "key_points": [
+        "Prevents duplicate accounts like 'User@gmail.com' vs 'user@gmail.com'.",
+        "Ensures reliable login lookups and unique index enforcement.",
+        "Always pair with validation and parameterized SQL queries to prevent injection attacks."
+      ]
+    }
+  ]
+}
