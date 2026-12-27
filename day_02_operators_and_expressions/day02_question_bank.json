@@ -1,0 +1,58 @@
+{
+  "day": 2,
+  "topic": "Operators & Expressions",
+  "brand": "SlateX (@slatex_2026)",
+  "questions": [
+    {
+      "id": "d2_q1",
+      "level": 1,
+      "type": "MCQ",
+      "question": "Which operator checks whether two values are equal in Python?",
+      "options": ["=", "==", "===", "!="],
+      "answer": "==",
+      "explanation": "`=` assigns a value to a variable; `==` compares two values for equality."
+    },
+    {
+      "id": "d2_q2",
+      "level": 1,
+      "type": "MCQ",
+      "question": "In Python, which expression returns True if a user is Prime OR has an order >= 1500?",
+      "options": [
+        "is_prime and total >= 1500",
+        "is_prime or total >= 1500",
+        "not is_prime and total >= 1500",
+        "is_prime == total"
+      ],
+      "answer": "is_prime or total >= 1500",
+      "explanation": "`or` returns True when at least one of the two conditions is True."
+    },
+    {
+      "id": "d2_q3",
+      "level": 2,
+      "type": "OUTPUT_PREDICTION",
+      "question": "What is the output of: print(True and False or True)?",
+      "options": ["True", "False", "None", "SyntaxError"],
+      "answer": "True",
+      "explanation": "`and` has higher precedence than `or`, so `(True and False) or True` evaluates to `False or True`, which is `True`."
+    },
+    {
+      "id": "d2_q4",
+      "level": 2,
+      "type": "CODING",
+      "question": "Use Decimal to compute 20% discount on ₹2,500 and print the final amount.",
+      "solution": "from decimal import Decimal\nprice = Decimal('2500')\ndiscount = price * Decimal('0.20')\nprint(price - discount)",
+      "expected_output": "2000.00"
+    },
+    {
+      "id": "d2_q5",
+      "level": 3,
+      "type": "ENGINEERING_SCENARIO",
+      "question": "Why is `0.1 + 0.2 == 0.3` False with Python floats, and how should fintech apps handle money?",
+      "key_points": [
+        "Floats use IEEE-754 binary representation, where 0.1 and 0.2 cannot be represented exactly (0.1 + 0.2 == 0.30000000000000004).",
+        "Over millions of orders, tiny rounding errors corrupt ledgers, invoices, and reconciliation reports.",
+        "Production billing systems use `decimal.Decimal` (with explicit rounding like `ROUND_HALF_UP`) or store amounts as exact integer minor units (paise/cents)."
+      ]
+    }
+  ]
+}
