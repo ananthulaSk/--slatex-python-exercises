@@ -1,0 +1,54 @@
+{
+  "day": 1,
+  "topic": "Variables & Data Types",
+  "brand": "SlateX (@slatex_2026)",
+  "questions": [
+    {
+      "id": "d1_q1",
+      "level": 1,
+      "type": "MCQ",
+      "question": "Which data type should store whether a bank account is currently active?",
+      "options": ["int", "float", "str", "bool"],
+      "answer": "bool",
+      "explanation": "Active status has only two states (True or False), which maps directly to bool."
+    },
+    {
+      "id": "d1_q2",
+      "level": 1,
+      "type": "MCQ",
+      "question": "What does Python store in balance after executing: balance = 10000.50?",
+      "options": ["int", "float", "str", "bool"],
+      "answer": "float",
+      "explanation": "Decimal numbers are stored as float in Python."
+    },
+    {
+      "id": "d1_q3",
+      "level": 2,
+      "type": "OUTPUT_PREDICTION",
+      "question": "What happens when you run: balance = '10000'; deposit = 2000; print(balance + deposit)?",
+      "options": ["12000", "100002000", "TypeError", "ValueError"],
+      "answer": "TypeError",
+      "explanation": "Python does not implicitly add a string ('10000') and an integer (2000). Fix with int(balance) + deposit or float(balance) + deposit."
+    },
+    {
+      "id": "d1_q4",
+      "level": 2,
+      "type": "CODING",
+      "question": "Write 3 lines of Python to convert deposit = '2000' into a float and add it to balance = 10000.50.",
+      "solution": "balance = 10000.50\ndeposit = '2000'\nprint(balance + float(deposit))",
+      "expected_output": "12000.5"
+    },
+    {
+      "id": "d1_q5",
+      "level": 3,
+      "type": "ENGINEERING_SCENARIO",
+      "question": "Why can't a real bank store 10,000 customer balances as balance_1, balance_2, ... variables?",
+      "key_points": [
+        "Variables live in volatile RAM — restarting the app wipes all balances.",
+        "Individual variable names don't scale to thousands or millions of dynamic customers.",
+        "No transaction safety, validation, audit trail, or concurrency control (race conditions).",
+        "Real systems use relational databases (PostgreSQL) with ACID transactions and row-level locking."
+      ]
+    }
+  ]
+}
